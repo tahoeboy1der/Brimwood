@@ -131,8 +131,11 @@ footer .wrap{display:flex; justify-content: space-between; align-items: center;}
   .hero-grid{grid-template-columns:1fr;gap:4rem}
   .portrait{justify-self:start;max-width:20rem}
   .wrap{padding:0 1.5rem}
-  .hero{padding-top:10rem; padding-bottom: 5rem;}
-  .top nav a:not(.cta){display:none}
+  .hero{padding-top:12rem; padding-bottom: 5rem;}
+  .top .wrap{position:relative;height:auto;flex-direction:column;align-items:flex-start;padding-top:1.5rem;padding-bottom:.25rem}
+  .top nav{gap:clamp(1rem,5vw,1.75rem);margin-top:.75rem}
+  .top nav a:not(.cta){padding:.6rem 0}
+  .top nav a.cta{position:absolute;top:1.6rem;right:1.5rem;padding:.5rem 1rem}
   .services, .model-grid, .who, .creds {grid-template-columns:1fr; gap:1.5rem;}
   .timeline-content { grid-template-columns: 1fr; gap: 0.5rem; }
   .timeline li { padding-bottom: 2.5rem; }
