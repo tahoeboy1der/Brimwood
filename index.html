@@ -8,6 +8,27 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@300;400;500;600&family=Public+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Brimwood Consulting",
+  "legalName": "Brimwood Consulting LLC",
+  "url": "https://brimwoodconsulting.com/",
+  "image": "https://brimwoodconsulting.com/headshot.jpg",
+  "email": "info@brimwoodconsulting.com",
+  "description": "Fractional and advisory leadership in AI governance, cybersecurity, enterprise architecture and digital transformation for startups and mid-market companies.",
+  "address": {"@type": "PostalAddress", "addressCountry": "US"},
+  "areaServed": "Worldwide",
+  "knowsAbout": ["AI governance", "Generative AI", "Cybersecurity", "Fractional CISO", "Fractional Chief AI Officer", "Enterprise architecture", "Digital transformation"],
+  "employee": {
+    "@type": "Person",
+    "name": "Geoff Brim",
+    "jobTitle": "Managing Director",
+    "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "CISSP"}
+  }
+}
+</script>
 <style>
 :root{
   --navy: #080D14; /* Deeper, richer navy */
@@ -57,6 +78,10 @@ p{margin:0}
 .btn{display:inline-block;background:var(--brass);color:var(--navy);font-weight:600;text-decoration:none;padding:1.1rem 2.2rem;border-radius:2px;font-size:1.05rem;letter-spacing:.02em; transition: background 0.2s ease;}
 .btn:hover{background:var(--brass-hover)}
 
+.hero .actions{display:flex;flex-wrap:wrap;gap:1.25rem 2rem;align-items:center}
+.hero .actions .addr{color:#D1D5DB;font-size:1rem;text-underline-offset:4px}
+.hero .actions .addr:hover{color:#fff}
+
 .hero-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:5rem;align-items:center}
 .portrait{margin:0;justify-self:end;max-width:22rem;width:100%; position:relative;}
 .portrait-img { display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; background: var(--navy-2); border-bottom: 3px solid var(--brass); }
@@ -95,6 +120,14 @@ section.block{padding:8rem 0}
 .who h3 { color: var(--navy); margin-bottom: 0.75rem;}
 .who p{color:var(--muted); font-size: 1.05rem;}
 
+#work{background:var(--surface)}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.story{padding:2.5rem;background:var(--paper);border-top:3px solid var(--brass)}
+.story .role{display:block;margin-top:.5rem;color:var(--muted);font-size:.95rem}
+.story dl{margin:0}
+.story dt{margin-top:1.5rem;color:var(--navy);font-weight:600;font-size:.95rem}
+.story dd{margin:.25rem 0 0;color:var(--muted);font-size:1.05rem}
+
 #experience{background:var(--paper)}
 .timeline{list-style:none;margin:0;padding:0; border-left: 1px solid var(--line); margin-left: 1rem;}
 .timeline li{position: relative; padding: 0 0 3.5rem 3rem;}
@@ -122,6 +155,7 @@ footer{background:var(--navy-2);color:var(--steel);font-size:.9rem;padding:2rem 
 footer .wrap{display:flex; justify-content: space-between; align-items: center;}
 
 @media (max-width:1024px){
+  .work{grid-template-columns:1fr}
   .hero-grid{gap:3rem}
   .intro{grid-template-columns:1fr; gap:2rem;}
   .intro h2::after { margin-top: 1.25rem; }
@@ -169,6 +203,7 @@ footer .wrap{display:flex; justify-content: space-between; align-items: center;}
         <p class="lede">Executive advisory and fractional leadership in AI governance, cybersecurity, and enterprise architecture. Empowering forward-thinking startups and mid-market companies to scale securely and confidently.</p>
         <div class="actions">
           <a class="btn" href="mailto:info@brimwoodconsulting.com?subject=Brimwood%20Consulting%20inquiry">Discuss an Engagement</a>
+          <a class="addr" href="mailto:info@brimwoodconsulting.com?subject=Brimwood%20Consulting%20inquiry">info@brimwoodconsulting.com</a>
         </div>
       </div>
       <figure class="portrait">
@@ -262,6 +297,53 @@ footer .wrap{display:flex; justify-content: space-between; align-items: center;}
         <h3>Global Reach</h3>
         <p>Based in the US, I operate globally, providing remote advisory and fractional leadership to clients around the world.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="work">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Selected work.</h2>
+      <p>Three examples from my career, in the roles shown, of the problems I help leadership teams work through.</p>
+    </div>
+    <div class="work">
+      <article class="story">
+        <h3>Deciding on AI before committing to it</h3>
+        <span class="role">Quintsera, 2024 – Present</span>
+        <dl>
+          <dt>The challenge</dt>
+          <dd>Leadership teams need to decide where to adopt GenAI, and what risk they are taking on, before they commit the whole enterprise to it.</dd>
+          <dt>What I do</dt>
+          <dd>I advise CEOs, CIOs and CTOs on AI risk, governance and responsible-use frameworks, and set decision gates that come before any enterprise commitment.</dd>
+          <dt>What it gives them</dt>
+          <dd>Governance and controls that leadership can act on, with the risk discussed at client and board level.</dd>
+        </dl>
+      </article>
+      <article class="story">
+        <h3>Testing infrastructure decisions with digital twins</h3>
+        <span class="role">Deutsche Telekom, 2016 – 2018</span>
+        <dl>
+          <dt>The challenge</dt>
+          <dd>Enterprise infrastructure and operations decisions involve many moving parts, and mistakes are costly to undo once the money is committed.</dd>
+          <dt>What I did</dt>
+          <dd>As Vice President, I led B2B innovation architecture across immersive, real-time and digital twin platforms, using simulation to model complex environments first.</dd>
+          <dt>What it delivered</dt>
+          <dd>A way for business and architecture teams to test choices in simulation and decide before committing.</dd>
+        </dl>
+      </article>
+      <article class="story">
+        <h3>Leading major SAP implementations</h3>
+        <span class="role">PwC, 1989 – 2000</span>
+        <dl>
+          <dt>The challenge</dt>
+          <dd>Large companies, including Nike, McKesson and Micron, were putting in SAP, a change that reaches across the whole business.</dd>
+          <dt>What I did</dt>
+          <dd>I led the technical teams, and also worked on complex public sector projects for state transportation and criminal justice agencies.</dd>
+          <dt>What it delivered</dt>
+          <dd>15+ major SAP implementations.</dd>
+        </dl>
+      </article>
     </div>
   </div>
 </section>
@@ -360,7 +442,7 @@ footer .wrap{display:flex; justify-content: space-between; align-items: center;}
     </div>
     <div class="side">
       <a class="btn" href="mailto:info@brimwoodconsulting.com?subject=Brimwood%20Consulting%20inquiry">Discuss an Engagement</a>
-      <span class="addr">info@brimwoodconsulting.com</span>
+      <a class="addr" href="mailto:info@brimwoodconsulting.com?subject=Brimwood%20Consulting%20inquiry">info@brimwoodconsulting.com</a>
     </div>
   </div>
 </section>

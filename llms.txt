@@ -1,0 +1,25 @@
+# Brimwood Consulting
+
+> Fractional and advisory leadership in AI governance, cybersecurity and enterprise architecture for startups and mid-market companies. Led by Geoff Brim, Managing Director, CISSP, with over 30 years in enterprise technology. Based in the United States, working remotely with clients worldwide.
+
+## Services
+
+- Secure and responsible AI adoption: governance, risk management and responsible use policies for generative AI
+- Cybersecurity strategy: executive-level security strategy and investment priorities
+- Enterprise architecture: data platforms, integration and modernization
+- Technology strategy: digital transformation roadmaps
+
+## Ways to engage
+
+- Fractional CISO
+- Fractional Chief AI Officer
+- Strategic advisory for founders, CEOs and boards
+- Fixed-scope assessments and projects: AI readiness, security posture reviews, architecture roadmaps
+
+## Links
+
+- [Home page](https://brimwoodconsulting.com/): services, engagement models, selected work and background
+
+## Contact
+
+info@brimwoodconsulting.com
