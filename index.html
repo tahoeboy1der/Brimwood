@@ -48,7 +48,11 @@
 html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.75 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit; transition: color 0.2s ease;}
-:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:2px}
+.top :focus-visible,.hero :focus-visible,.contact :focus-visible,footer :focus-visible,.skip:focus-visible{outline-color:var(--brass)}
+.skip{position:absolute;left:1rem;top:-5rem;z-index:20;background:#fff;color:var(--navy);padding:.6rem 1.25rem;border-radius:2px;font-weight:600}
+.skip:focus{top:1rem}
+main:focus{outline:none}
 .wrap{max-width:78rem;margin:0 auto;padding:0 2.5rem}
 
 /* Typography */
@@ -182,6 +186,7 @@ footer .wrap{display:flex; justify-content: space-between; align-items: center;}
 </style>
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="mark" href="#top" aria-label="Brimwood Consulting home">Brimwood<small>CONSULTING</small></a>
@@ -194,7 +199,7 @@ footer .wrap{display:flex; justify-content: space-between; align-items: center;}
   </div>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1">
 <section class="hero">
   <div class="wrap">
     <div class="hero-grid">

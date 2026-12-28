@@ -15,7 +15,11 @@
   --serif:"Spectral",Georgia,"Times New Roman",serif;--sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.75 var(--sans);-webkit-font-smoothing:antialiased}
-:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:2px}
+header :focus-visible,.contact :focus-visible,footer :focus-visible,.skip:focus-visible{outline-color:var(--brass)}
+.skip{position:absolute;left:1rem;top:-5rem;z-index:20;background:#fff;color:var(--navy);padding:.6rem 1.25rem;border-radius:2px;font-weight:600}
+.skip:focus{top:1rem}
+main:focus{outline:none}
 .wrap{max-width:52rem;margin:0 auto;padding:0 1.5rem}
 h1,h2,h3{font-family:var(--serif);line-height:1.2;margin:0;letter-spacing:-.015em;color:var(--navy);text-wrap:balance}
 h1{font-size:clamp(2.4rem,6vw,3.6rem);font-weight:400;color:#fff}
@@ -50,6 +54,7 @@ footer{background:var(--navy-2);color:var(--steel);font-size:.9rem;padding:2rem 
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header>
   <div class="wrap">
     <div class="bar">
@@ -61,7 +66,7 @@ footer{background:var(--navy-2);color:var(--steel);font-size:.9rem;padding:2rem 
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <div class="wrap">
   <h2>How many points each issue costs</h2>
   <p>We give every issue a priority, based on how much it could cost your business.</p>
