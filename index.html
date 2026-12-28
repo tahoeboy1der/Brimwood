@@ -69,7 +69,7 @@ main:focus{outline:none}
 
 /* Typography */
 h1, h2, h3{text-wrap:balance;font-family:var(--serif);line-height:1.15;margin:0;letter-spacing:-.015em; color:var(--navy)}
-h1{font-size:clamp(2.8rem, 6vw, 4.5rem);font-weight:400;}
+h1{font-size:clamp(2.4rem, 4.5vw, 3.5rem);font-weight:400;}
 h2{font-size:clamp(2.2rem, 4vw, 3.2rem);font-weight:400; max-width: 22ch;}
 h3{font-size:1.4rem; font-weight:500;}
 p{margin:0}
@@ -127,6 +127,7 @@ section.block{padding:8rem 0}
 .model{padding:3rem; background:var(--paper); border-top: 3px solid var(--navy-2); box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02);}
 .model.project { border-top-color: var(--brass); }
 .model p{margin-top:1rem;color:var(--muted);max-width:32rem; font-size: 1.05rem;}
+.model p.terms{color:var(--navy);font-weight:500;font-size:1rem}
 .pricing{margin-top:4rem;font-size:1.1rem;color:var(--muted); text-align: center;}
 .pricing a{color:var(--navy);font-weight:500; text-decoration-color: var(--brass); text-underline-offset: 4px;}
 .pricing a:hover { color: var(--brass); }
@@ -137,7 +138,7 @@ section.block{padding:8rem 0}
 .who p{color:var(--muted); font-size: 1.05rem;}
 
 #work{background:var(--surface)}
-.work{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.work{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem}
 .story{padding:2.5rem;background:var(--paper);border-top:3px solid var(--brass)}
 .story .role{display:block;margin-top:.5rem;color:var(--muted);font-size:.95rem}
 .story dl{margin:0}
@@ -154,6 +155,7 @@ section.block{padding:8rem 0}
 .timeline h3{font-size:1.35rem; margin-bottom: 0.25rem;}
 .timeline .role{color:var(--navy-2);font-weight:500;font-size:1rem; margin-bottom: 1rem; display: inline-block;}
 .timeline p.d{color:var(--muted); font-size: 1.05rem;}
+.timeline p.d + p.d{margin-top:.75rem}
 
 .creds{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;margin-top:5rem; padding-top: 4rem; border-top: 1px solid var(--line);}
 .creds strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.6rem;color:var(--navy); margin-bottom: 0.25rem;}
@@ -219,8 +221,8 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:.25rem 1.5rem; justify-content: s
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <h1>Bridge the gap between technology and business strategy.</h1>
-        <p class="lede">Executive advisory and fractional leadership in AI governance, cybersecurity, and enterprise architecture. Empowering forward-thinking startups and mid-market companies to scale securely and confidently.</p>
+        <h1>Security and AI leadership for growing companies, without a <span style="white-space:nowrap">full-time</span> hire.</h1>
+        <p class="lede">I help founders and leadership teams at startups and mid-market companies decide how to adopt AI safely and where security spending actually reduces risk, as a fractional CISO, fractional Chief AI Officer or adviser.</p>
         <div class="actions">
           <a class="btn" href="mailto:Geoff@brimwoodconsulting.com?subject=Brimwood%20Consulting%20inquiry">Discuss an Engagement</a>
           <a class="addr" href="mailto:Geoff@brimwoodconsulting.com?subject=Brimwood%20Consulting%20inquiry">Geoff@brimwoodconsulting.com</a>
@@ -280,21 +282,25 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:.25rem 1.5rem; justify-content: s
       <div class="model">
         <h3>Fractional CISO</h3>
         <p>Executive accountability for security strategy, risk management, and compliance, integrated into your leadership team without the overhead of a full-time hire.</p>
+        <p class="terms">Typically two to four days a month, starting with 90 days, then month to month.</p>
       </div>
       <div class="model">
         <h3>Fractional Chief AI Officer</h3>
         <p>Dedicated leadership to pilot and scale AI initiatives, ensuring safe adoption, robust governance, and alignment with corporate strategy.</p>
+        <p class="terms">Typically two to four days a month, starting with 90 days, then month to month.</p>
       </div>
       <div class="model">
         <h3>Strategic Advisory</h3>
         <p>Ongoing, high-level counsel for founders, CEOs, and boards navigating complex technology pivots, scaling challenges, and organizational alignment.</p>
+        <p class="terms">A monthly session plus email and calls in between, on a rolling monthly basis.</p>
       </div>
       <div class="model project">
         <h3>Targeted Assessments & Projects</h3>
         <p>Fixed-scope, high-impact engagements delivering clear deliverables, such as AI readiness assessments, security posture reviews, or architecture modernization roadmaps.</p>
+        <p class="terms">A fixed scope and fixed fee, usually two to six weeks.</p>
       </div>
     </div>
-    <p class="pricing">Engagements are custom-scoped to your objectives. <a href="mailto:Geoff@brimwoodconsulting.com?subject=Brimwood%20Consulting%20pricing">Email me</a> to discuss structuring a partnership.</p>
+    <p class="pricing">Every engagement is scoped to what you need. <a href="mailto:Geoff@brimwoodconsulting.com?subject=Brimwood%20Consulting%20pricing">Tell me where you are</a>, and I'll suggest the lightest option that fits.</p>
   </div>
 </section>
 
@@ -325,7 +331,7 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:.25rem 1.5rem; justify-content: s
   <div class="wrap">
     <div class="intro">
       <h2>Selected work.</h2>
-      <p>Three examples from my career, in the roles shown, of the problems I help leadership teams work through.</p>
+      <p>Four examples from my career, in the roles shown, of the problems I help leadership teams work through.</p>
     </div>
     <div class="work">
       <article class="story">
@@ -337,7 +343,7 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:.25rem 1.5rem; justify-content: s
           <dt>What I do</dt>
           <dd>I advise CEOs, CIOs and CTOs on AI risk, governance and responsible-use frameworks, and set decision gates that come before any enterprise commitment.</dd>
           <dt>What it gives them</dt>
-          <dd>Governance and controls that leadership can act on, with the risk discussed at client and board level.</dd>
+          <dd>A clear go or no-go on AI before money is committed. I've delivered several AI readiness assessments, using a 24-question, six-pillar method I co-developed.</dd>
         </dl>
       </article>
       <article class="story">
@@ -349,7 +355,7 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:.25rem 1.5rem; justify-content: s
           <dt>What I did</dt>
           <dd>As Vice President, I led B2B innovation architecture across immersive, real-time and digital twin platforms, using simulation to model complex environments first.</dd>
           <dt>What it delivered</dt>
-          <dd>A way for business and architecture teams to test choices in simulation and decide before committing.</dd>
+          <dd>Business and architecture teams could test choices in simulation before committing money. I ran 16 innovation projects on a $6 million annual budget and moved development from a traditional SDLC to Agile, which made releases more efficient and higher in quality.</dd>
         </dl>
       </article>
       <article class="story">
@@ -357,11 +363,20 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:.25rem 1.5rem; justify-content: s
         <span class="role">PwC, 1989 – 2000</span>
         <dl>
           <dt>The challenge</dt>
-          <dd>Large companies, including Nike, McKesson and Micron, were putting in SAP, a change that reaches across the whole business.</dd>
+          <dd>Large companies were putting in SAP, a change that reaches across the whole business.</dd>
           <dt>What I did</dt>
           <dd>I led the technical teams, and also worked on complex public sector projects for state transportation and criminal justice agencies.</dd>
           <dt>What it delivered</dt>
-          <dd>15+ major SAP implementations.</dd>
+          <dd>More than 15 SAP implementations worth over $250 million in total, for clients including a global footwear company, McKesson and Micron. I also ran PwC's West region SAP Basis practice, which brought in over $9 million a year.</dd>
+        </dl>
+      </article>
+      <article class="story">
+        <h3>Guiding 5G and privacy products</h3>
+        <span class="role">Brimwood Consulting, for an Australian telecommunications company, 2019</span>
+        <dl>
+          <dt>What I did</dt>
+          <dd>I guided their product teams on 5G and privacy, developing products that showed business customers real value.</dd>
+          <dd>As the company's representative, I gave presentations on AI ethics and met with CSIRO's Data61 team while they were developing Australia's AI Ethics Framework.</dd>
         </dl>
       </article>
     </div>
@@ -380,7 +395,7 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:.25rem 1.5rem; justify-content: s
           <span class="yrs">2024 – Present</span>
           <div>
             <h3>Quintsera Technology</h3>
-            <span class="role">Head of AI and Cybersecurity</span>
+            <span class="role">Fractional Head of AI and Cybersecurity</span>
             <p class="d">Leading AI strategy and cybersecurity operations, ensuring secure, responsible, and effective adoption of advanced technologies.</p>
           </div>
         </div>
@@ -391,7 +406,8 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:.25rem 1.5rem; justify-content: s
           <div>
             <h3>Brimwood Consulting</h3>
             <span class="role">Managing Director</span>
-            <p class="d">Providing strategic consulting and advisory services in AI governance, cybersecurity, enterprise architecture, and digital transformation for startups, SMEs, and enterprise clients including Telstra.</p>
+            <p class="d">Providing strategic consulting and advisory services in AI governance, cybersecurity, enterprise architecture, and digital transformation for startups, SMEs, and enterprise clients including an Australian telecommunications company.</p>
+            <p class="d">Brimwood Consulting is my own practice. I'm also the fractional Head of AI and Cybersecurity at Quintsera, so I take on a small number of Brimwood clients at a time and give each one my direct attention.</p>
           </div>
         </div>
       </li>
@@ -441,7 +457,7 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:.25rem 1.5rem; justify-content: s
           <div>
             <h3>PwC</h3>
             <span class="role">Principal Consultant</span>
-            <p class="d">Led technical teams on 15+ major SAP implementations for global clients including Nike, McKesson, Micron, and PetSmart. Incubated and launched a corporate startup focused on digital rights management.</p>
+            <p class="d">Led technical teams on 15+ major SAP implementations for clients including a global footwear company, McKesson, and Micron. Incubated and launched a corporate startup focused on digital rights management.</p>
           </div>
         </div>
       </li>
@@ -457,7 +473,7 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:.25rem 1.5rem; justify-content: s
 <section class="contact" id="contact">
   <div class="wrap">
     <div>
-      <h2>Ready to navigate complexity with confidence?</h2>
+      <h2>Have a security or AI decision coming up? Tell me about it.</h2>
       <p>Send a brief note about your organization's current strategic challenges. I will reply promptly to schedule an exploratory conversation.</p>
     </div>
     <div class="side">
